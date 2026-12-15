@@ -1,2 +1,2 @@
-# svg-landscape-gallery
-SVG風景画ギャラリー
+# svg-art-gallery
+SVGアートギャラリー
